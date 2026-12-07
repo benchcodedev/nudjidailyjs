@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="31" fill="#F4A950"/>
+  <text x="30" y="39" text-anchor="middle" font-family="'Nunito', 'DM Sans', sans-serif" font-weight="900" font-size="21" letter-spacing="-0.8" fill="#FFFFFF">nudji</text>
+  <ellipse cx="47.5" cy="19.5" rx="3.2" ry="2.1" transform="rotate(-32 47.5 19.5)" fill="#FFFFFF"/>
+</svg>

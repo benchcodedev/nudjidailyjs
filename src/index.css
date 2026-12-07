@@ -1,0 +1,339 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   NUDJI DAILY (@nudjidaily) — DESIGN TOKENS
+   Matched to Nudji Official Instagram palette: warm terracotta orange,
+   apricot oat gold, creamy oat beige, toasted sand, and roasted espresso.
+   ========================================================================== */
+:root {
+  --color-brand-950: #261109;
+  --color-brand-900: #3D1C10;
+  --color-brand-800: #582917;
+  --color-terracotta: #E56A36;
+  --color-terracotta-dark: #CC5523;
+  --color-apricot: #F7B452;
+  --color-apricot-hover: #EE9F36;
+  --color-cream: #FBF5EC;
+  --color-cream-dark: #F1E4D3;
+  --color-ink: #261109;
+  --color-white: #FFFFFF;
+
+  --font-display: 'Barlow Condensed', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-brand: 'Nunito', 'DM Sans', ui-sans-serif, sans-serif;
+
+  --container-max: 1240px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-apricot);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-nudji {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .container-nudji {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container-nudji {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+
+  .section-pad {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  @media (min-width: 768px) {
+    .section-pad {
+      padding-top: 6rem;
+      padding-bottom: 6rem;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .section-pad {
+      padding-top: 7rem;
+      padding-bottom: 7rem;
+    }
+  }
+
+  .heading-hero {
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 0.93;
+    letter-spacing: -0.012em;
+    font-size: clamp(2.75rem, 6.2vw, 5.5rem);
+  }
+
+  .heading-display {
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+    font-size: clamp(2.5rem, 5vw, 4.75rem);
+  }
+
+  .heading-section {
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+    font-size: clamp(2.35rem, 4.5vw, 4rem);
+  }
+
+  .heading-card {
+    font-family: var(--font-display);
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1;
+    letter-spacing: -0.005em;
+    font-size: clamp(1.35rem, 2vw, 1.75rem);
+  }
+
+  .hero-selection-box {
+    position: relative;
+    display: inline-block;
+    border: 1.5px solid var(--color-apricot);
+    color: var(--color-apricot);
+    padding: 0.06em 0.24em 0.04em;
+    margin: 0.06em 0;
+    background: rgba(247, 180, 82, 0.09);
+  }
+
+  .hero-selection-handle {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    background-color: var(--color-apricot);
+    border: 1.5px solid var(--color-brand-900);
+  }
+
+  .nudji-card {
+    @apply rounded-3xl shadow-nudji-card transition-all duration-300 ease-out;
+  }
+
+  .nudji-card-hover {
+    @apply rounded-3xl shadow-nudji-card transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-nudji-card-hover;
+  }
+
+  .hero-botanical-bg {
+    background-color: var(--color-brand-900);
+    background-image:
+      radial-gradient(circle at 80% 30%, rgba(229, 106, 54, 0.34) 0%, rgba(247, 180, 82, 0.14) 30%, rgba(61, 28, 16, 0) 64%),
+      radial-gradient(circle at 12% 85%, rgba(229, 106, 54, 0.24) 0%, rgba(61, 28, 16, 0) 56%),
+      linear-gradient(155deg, #582917 0%, #3D1C10 52%, #261109 100%);
+  }
+
+  .cta-sky-bg {
+    background-image:
+      radial-gradient(ellipse at 25% 18%, rgba(255, 250, 240, 0.78) 0%, rgba(255, 255, 255, 0) 52%),
+      radial-gradient(ellipse at 82% 76%, rgba(247, 180, 82, 0.45) 0%, rgba(255, 255, 255, 0) 58%),
+      linear-gradient(180deg, #52A7DB 0%, #86C8EC 48%, #DCECF7 82%, #FBF0DF 100%);
+  }
+}
+
+/* ==========================================================================
+   INFINITE MARQUEE (Pure CSS, pause on hover)
+   ========================================================================== */
+@keyframes nudji-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-wrapper {
+  overflow: hidden;
+  user-select: none;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: nudji-marquee 26s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .marquee-track,
+.marquee-wrapper:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+/* ==========================================================================
+   SCROLL REVEAL & PAGE ENTRANCE
+   ========================================================================== */
+@keyframes nudji-page-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.page-enter {
+  animation: nudji-page-enter 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.js-enabled [data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.js-enabled [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.js-enabled [data-reveal-delay='1'] { transition-delay: 40ms; }
+.js-enabled [data-reveal-delay='2'] { transition-delay: 80ms; }
+.js-enabled [data-reveal-delay='3'] { transition-delay: 120ms; }
+.js-enabled [data-reveal-delay='4'] { transition-delay: 160ms; }
+.js-enabled [data-reveal-delay='5'] { transition-delay: 200ms; }
+.js-enabled [data-reveal-delay='6'] { transition-delay: 240ms; }
+
+/* ==========================================================================
+   SWIPER FLAVORS CAROUSEL (Active scale 1, Inactive 0.85)
+   ========================================================================== */
+.flavors-swiper {
+  overflow: visible !important;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+
+.flavors-swiper .swiper-slide {
+  z-index: 1;
+}
+
+.flavors-swiper .swiper-slide-active {
+  z-index: 10;
+}
+
+.flavors-swiper .flavor-card {
+  transform: scale(0.85);
+  opacity: 0.8;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.45s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.flavors-swiper .swiper-slide-active .flavor-card {
+  transform: scale(1);
+  opacity: 1;
+  box-shadow: 0 22px 50px -20px rgba(61, 28, 16, 0.22);
+  border-color: rgba(229, 106, 54, 0.35);
+}
+
+.flavors-swiper .swiper-slide-active .flavor-card-cta {
+  background-color: var(--color-terracotta);
+  color: var(--color-white);
+  border-color: var(--color-terracotta);
+}
+
+.flavors-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: rgba(61, 28, 16, 0.25);
+  opacity: 1;
+  transition: all 0.25s ease;
+}
+
+.flavors-swiper .swiper-pagination-bullet-active {
+  width: 24px;
+  border-radius: 9999px;
+  background: var(--color-terracotta);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track {
+    animation: none !important;
+  }
+
+  .page-enter {
+    animation: none !important;
+  }
+
+  .js-enabled [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .nudji-card,
+  .nudji-card-hover,
+  .flavors-swiper .flavor-card {
+    transition: none !important;
+  }
+
+  .nudji-card-hover:hover {
+    transform: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
