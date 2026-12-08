@@ -62,7 +62,7 @@ export function ComparisonTable({ data = productsData.comparison }) {
 
           {/* Right Comparison Card */}
           <div className="lg:col-span-7" data-reveal="true" data-reveal-delay="1">
-            <div className="rounded-3xl bg-white border border-brand-900/10 shadow-nudji-card p-5 sm:p-7 overflow-x-auto">
+            <div className="rounded-3xl bg-white border border-brand-900/10 shadow-nudji-soft p-5 sm:p-7 overflow-x-auto">
               <table className="w-full border-collapse min-w-[460px]">
                 <thead>
                   <tr>

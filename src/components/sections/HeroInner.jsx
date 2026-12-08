@@ -3,27 +3,17 @@ import { Icon } from '../Icon';
 
 export function HeroInner({ breadcrumb, title, subtitle, bgClass = 'hero-botanical-bg', children }) {
   return (
-    <section className={`${bgClass} relative overflow-hidden pt-28 pb-16 sm:pt-32 sm:pb-20 md:min-h-[46vh] flex items-end text-cream`}>
-      {/* Subtle warm roasted oat ambiance */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-0 w-[480px] h-[480px] rounded-full bg-terracotta/20 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 w-[420px] h-[420px] rounded-full bg-apricot/15 blur-3xl"
-      />
-
+    <section className={`${bgClass} relative overflow-hidden pt-28 pb-16 sm:pt-32 sm:pb-20 md:min-h-[44vh] flex items-end text-cream`}>
       <div className="container-nudji relative z-10 w-full">
         <nav aria-label="Breadcrumb" className="mb-5">
-          <ol className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-widest text-cream/70">
+          <ol className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-widest text-cream/65">
             <li>
               <Link to="/" className="hover:text-apricot transition-colors">
                 Home
               </Link>
             </li>
             <li aria-hidden="true">
-              <Icon name="chevron-right" className="w-3.5 h-3.5 text-cream/40" />
+              <Icon name="chevron-right" className="w-3.5 h-3.5 text-cream/35" />
             </li>
             <li className="text-apricot font-semibold" aria-current="page">
               {breadcrumb}

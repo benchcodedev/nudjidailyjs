@@ -139,38 +139,19 @@
     font-size: clamp(1.35rem, 2vw, 1.75rem);
   }
 
-  .hero-selection-box {
-    position: relative;
-    display: inline-block;
-    border: 1.5px solid var(--color-apricot);
-    color: var(--color-apricot);
-    padding: 0.06em 0.24em 0.04em;
-    margin: 0.06em 0;
-    background: rgba(247, 180, 82, 0.09);
-  }
-
-  .hero-selection-handle {
-    position: absolute;
-    width: 9px;
-    height: 9px;
-    background-color: var(--color-apricot);
-    border: 1.5px solid var(--color-brand-900);
-  }
-
   .nudji-card {
-    @apply rounded-3xl shadow-nudji-card transition-all duration-300 ease-out;
+    @apply rounded-3xl transition-all duration-300 ease-out;
   }
 
   .nudji-card-hover {
-    @apply rounded-3xl shadow-nudji-card transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-nudji-card-hover;
+    @apply rounded-3xl transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-nudji-card;
   }
 
   .hero-botanical-bg {
     background-color: var(--color-brand-900);
     background-image:
-      radial-gradient(circle at 80% 30%, rgba(229, 106, 54, 0.34) 0%, rgba(247, 180, 82, 0.14) 30%, rgba(61, 28, 16, 0) 64%),
-      radial-gradient(circle at 12% 85%, rgba(229, 106, 54, 0.24) 0%, rgba(61, 28, 16, 0) 56%),
-      linear-gradient(155deg, #582917 0%, #3D1C10 52%, #261109 100%);
+      radial-gradient(circle at 82% 24%, rgba(229, 106, 54, 0.22) 0%, rgba(61, 28, 16, 0) 58%),
+      linear-gradient(155deg, #582917 0%, #3D1C10 55%, #261109 100%);
   }
 
   .cta-sky-bg {

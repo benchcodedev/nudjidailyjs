@@ -62,13 +62,13 @@ export function ResourceDetailPage() {
 
       <section className="section-pad bg-cream pt-12">
         <div className="container-nudji max-w-4xl">
-          <div className="nudji-card bg-white p-3 border border-brand-900/10 mb-10">
+          <div className="overflow-hidden rounded-3xl bg-cream-dark mb-10">
             <ImageSlot
               src={article.image}
               alt={article.title}
               eager
               tone="cream"
-              rounded="rounded-2xl"
+              rounded="rounded-3xl"
               className="aspect-[16/9] w-full"
             />
           </div>

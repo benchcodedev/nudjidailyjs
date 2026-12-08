@@ -47,19 +47,12 @@ export function Navbar() {
               to={item.to}
               end={Boolean(item.end)}
               className={({ isActive }) =>
-                `relative px-3.5 py-2 text-sm font-medium rounded-full transition-colors duration-200 ${
-                  isActive ? 'text-apricot bg-white/10' : 'text-white/85 hover:text-white hover:bg-white/5'
+                `px-3.5 py-2 text-sm font-medium rounded-full transition-colors duration-200 ${
+                  isActive ? 'text-apricot bg-white/10' : 'text-white/80 hover:text-white'
                 }`
               }
             >
-              {({ isActive }) => (
-                <>
-                  {item.label}
-                  {isActive && (
-                    <span className="absolute left-1/2 -bottom-0.5 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-apricot" aria-hidden="true" />
-                  )}
-                </>
-              )}
+              {item.label}
             </NavLink>
           ))}
         </nav>
@@ -87,9 +80,11 @@ export function Navbar() {
               <path d="M6 8h12l-1 12H7L6 8Z" />
               <path d="M9 8V6a3 3 0 0 1 6 0v2" />
             </svg>
-            <span className="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-apricot text-ink text-[10px] font-bold flex items-center justify-center leading-none">
-              {cartCount}
-            </span>
+            {cartCount > 0 && (
+              <span className="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-apricot text-ink text-[10px] font-bold flex items-center justify-center leading-none">
+                {cartCount}
+              </span>
+            )}
           </button>
 
           <div className="hidden sm:block">

@@ -52,12 +52,12 @@ export function CtaBanner({ data = pagesData.home.ctaBanner }) {
 
             {/* Right Product Photo */}
             <div className="lg:col-span-6 flex justify-center lg:justify-end">
-              <div className="w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border-4 border-white/80 bg-white">
+              <div className="w-full max-w-md rounded-3xl overflow-hidden shadow-2xl">
                 <ImageSlot
                   src={data.productImage}
                   alt={data.productAlt}
                   tone="cream"
-                  rounded="rounded-2xl"
+                  rounded="rounded-3xl"
                   className="aspect-[4/4.2] w-full"
                 />
               </div>

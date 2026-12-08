@@ -32,12 +32,12 @@ export function LifestylePage() {
                 className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center"
               >
                 <div className={`lg:col-span-6 ${reverse ? 'lg:order-2' : ''}`} data-reveal="true">
-                  <div className="nudji-card bg-white p-3 border border-brand-900/10">
+                  <div className="overflow-hidden rounded-3xl bg-cream-dark">
                     <ImageSlot
                       src={scenario.image}
                       alt={scenario.imageAlt}
                       tone="cream"
-                      rounded="rounded-2xl"
+                      rounded="rounded-3xl"
                       className="aspect-[4/3.6] w-full"
                     />
                   </div>

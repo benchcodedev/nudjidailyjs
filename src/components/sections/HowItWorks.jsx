@@ -10,30 +10,28 @@ export function HowItWorks({ data = pagesData.home.howItWorks, showCta = true })
         <div className="text-center max-w-3xl mx-auto" data-reveal="true">
           <SectionLabel tone="terracotta">{data.label}</SectionLabel>
           <h2 className="heading-section mt-4 text-brand-900">{data.heading}</h2>
-          <p className="mt-4 text-sm sm:text-base text-brand-900/75">{data.subtitle}</p>
+          <p className="mt-4 text-sm sm:text-base text-brand-900/70">{data.subtitle}</p>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-7">
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-7">
           {data.steps.map((step, idx) => (
             <article key={step.number} className="flex flex-col" data-reveal="true" data-reveal-delay={String(idx + 1)}>
-              <div className="relative rounded-3xl bg-white p-2.5 border border-brand-900/10 shadow-nudji-card">
-                <div className="aspect-[4/3.6] overflow-hidden rounded-2xl bg-cream-dark">
-                  <ImageSlot
-                    src={step.image}
-                    alt={step.alt}
-                    tone="cream"
-                    rounded="rounded-2xl"
-                    className="w-full h-full"
-                  />
-                </div>
-                <span className="absolute -bottom-5 left-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-brand-900 text-apricot font-display font-extrabold text-base flex items-center justify-center ring-4 ring-cream shadow-md">
-                  {step.number}
-                </span>
+              <div className="aspect-[4/3.6] overflow-hidden rounded-3xl bg-cream-dark">
+                <ImageSlot
+                  src={step.image}
+                  alt={step.alt}
+                  tone="cream"
+                  rounded="rounded-3xl"
+                  className="w-full h-full"
+                />
               </div>
 
-              <div className="mt-8 text-center px-2">
-                <h3 className="heading-card text-brand-900">{step.title}</h3>
-                <p className="mt-2.5 text-sm text-brand-900/75 leading-relaxed">{step.description}</p>
+              <div className="mt-5 px-1">
+                <p className="text-xs font-bold uppercase tracking-[0.16em] text-terracotta">
+                  Step {step.number}
+                </p>
+                <h3 className="heading-card mt-1.5 text-brand-900">{step.title}</h3>
+                <p className="mt-2 text-sm text-brand-900/75 leading-relaxed">{step.description}</p>
               </div>
             </article>
           ))}
