@@ -23,7 +23,7 @@ export function HeroHome() {
               <span className="block">{hero.line3}</span>
             </h1>
 
-            <p className="mt-6 max-w-lg text-base sm:text-lg text-cream/80 leading-relaxed">
+            <p className="mt-6 max-w-lg text-base sm:text-lg text-cream/80 leading-relaxed text-justify">
               {hero.subtitle}
             </p>
 

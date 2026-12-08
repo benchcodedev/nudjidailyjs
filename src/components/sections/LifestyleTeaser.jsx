@@ -13,7 +13,7 @@ export function LifestyleTeaser({ data = pagesData.home.lifestyleTeaser }) {
           <div className="lg:col-span-5" data-reveal="true">
             <SectionLabel tone="terracotta">{data.label}</SectionLabel>
             <h2 className="heading-section mt-4 text-brand-900">{data.heading}</h2>
-            <p className="mt-5 text-base text-brand-900/75 leading-relaxed">{data.body}</p>
+            <p className="mt-5 text-base text-brand-900/75 leading-relaxed text-justify">{data.body}</p>
             <div className="mt-8">
               <Button to="/lifestyle" variant="dark" size="lg">
                 {data.cta}

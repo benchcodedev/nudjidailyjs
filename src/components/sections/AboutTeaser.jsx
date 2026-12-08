@@ -25,7 +25,7 @@ export function AboutTeaser({ data = pagesData.home.aboutTeaser }) {
           <div className="lg:col-span-7 lg:pl-4" data-reveal="true" data-reveal-delay="1">
             <SectionLabel tone="terracotta">{data.label}</SectionLabel>
             <h2 className="heading-section mt-4 text-brand-900">{data.heading}</h2>
-            <p className="mt-5 text-base sm:text-lg text-brand-900/75 leading-relaxed max-w-xl">
+            <p className="mt-5 text-base sm:text-lg text-brand-900/75 leading-relaxed max-w-xl text-justify">
               {data.body}
             </p>
             <div className="mt-8">

@@ -42,7 +42,7 @@ export function AboutPage() {
                 <div className={`lg:col-span-7 ${reverse ? 'lg:order-1' : ''}`} data-reveal="true" data-reveal-delay="1">
                   <SectionLabel tone="terracotta">{story.label}</SectionLabel>
                   <h2 className="heading-section mt-4 text-brand-900">{story.heading}</h2>
-                  <div className="mt-5 space-y-4 text-base text-brand-900/80 leading-relaxed">
+                  <div className="mt-5 space-y-4 text-base text-brand-900/80 leading-relaxed text-justify">
                     {story.body.map((p, i) => (
                       <p key={i}>{p}</p>
                     ))}
@@ -88,7 +88,7 @@ export function AboutPage() {
             <div className="lg:col-span-6" data-reveal="true">
               <SectionLabel tone="terracotta">{whyOatmeal.label}</SectionLabel>
               <h2 className="heading-section mt-4 text-brand-900">{whyOatmeal.heading}</h2>
-              <div className="mt-5 space-y-4 text-base text-brand-900/80 leading-relaxed">
+              <div className="mt-5 space-y-4 text-base text-brand-900/80 leading-relaxed text-justify">
                 {whyOatmeal.paragraphs.map((p, i) => (
                   <p key={i}>{p}</p>
                 ))}
